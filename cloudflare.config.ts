@@ -104,10 +104,7 @@ export default defineConfig((ctx) => ({
       // Static assets (the client build and public/), read by the PDF writer for its CJK fallback
       // fonts (public/pdf-fonts, see src/server/services/pdf-font.ts).
       ASSETS: bindings.assets(),
-      FILES: bindings.r2({
-        name: "freshbos-receipts",
-      }),
-      // Cloudflare Email Service (Settings → Email → "Cloudflare Email Service", or EMAIL_PROVIDER=cloudflare).
+     // Cloudflare Email Service (Settings → Email → "Cloudflare Email Service", or EMAIL_PROVIDER=cloudflare).
       // Unused unless that provider is chosen. Sending to any recipient needs the Workers Paid plan and a
       // From domain onboarded under Email Service → Email Sending. `pnpm run dev` simulates it (logs only).
       EMAIL: bindings.sendEmail(),
